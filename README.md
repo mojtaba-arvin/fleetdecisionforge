@@ -1,4 +1,20 @@
-# GitHub Repository Bootstrap
+# FleetDecisionForge
+
+FleetDecisionForge is a provisional product concept for fleet decision support. It explores vehicle allocation, route and schedule planning, fleet availability and utilization, operating costs, and operational constraints.
+
+## Product documentation
+
+- [Product overview](docs/product-overview.md)
+- [Product scope](docs/product-scope.md)
+- [Competitive landscape](docs/competitive-landscape.md)
+- [Naming and brand](docs/naming-and-brand.md)
+- [Discovery and validation](docs/discovery-and-validation.md)
+- [Product documentation index](docs/README.md)
+
+The concept is distinct from fleet tracking, driver surveillance, predictive maintenance, navigation, and autonomous dispatch. No architecture, technology, optimization algorithm, solver, provider, integration, storage, deployment, distribution, or release decision is made.
+
+## Repository template and engineering foundation
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
